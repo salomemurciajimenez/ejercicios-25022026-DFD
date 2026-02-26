@@ -1,4 +1,4 @@
-# ejercicios-25022026-DFD
+# Ejercicios-25022026-DFD
 ## Integrantes
 - Salomé Murcia Jiménez - ID 001140148
 ## Tema
